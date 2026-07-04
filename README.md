@@ -11,12 +11,12 @@ A command-line chatbot built with Node.js and Google's Gemini Interactions API. 
 ⚡ Simple and lightweight — built with plain Node.js, no heavy frameworks
 
 
-# Prerequisites
+## Prerequisites
 
 
 Node.js (v18 or higher recommended)
 A Google Gemini API key (get one here).
 
-# Author
+## Author
 Yasir Ali
 CS Student At Sukkur IBA 
